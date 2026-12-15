@@ -1,0 +1,9 @@
+claves_locales.h
+google-services.json
+local.properties
+.gradle/
+.kotlin/
+.idea/
+build/
+*.jks
+*.keystore
